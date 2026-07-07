@@ -1,0 +1,6 @@
+{
+  "name": "El Universo Que Iluminaron",
+  "description": "Una experiencia web 3D interactiva y cinematográfica para homenajear a los maestros de Matemática y Física.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
